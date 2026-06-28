@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#02030b" />
+    <meta
+      name="description"
+      content="A real-time, interactive black hole visualization rendered with HTML Canvas."
+    />
+    <title>Event Horizon</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="scene" aria-label="动态黑洞可视化">
+      <canvas id="universe" aria-hidden="true"></canvas>
+      <div class="vignette"></div>
+      <header class="title">
+        <p>DEEP SPACE OBSERVATORY</p>
+        <h1>EVENT HORIZON</h1>
+        <span>吸积盘观测中 · 移动鼠标感受引力扰动</span>
+      </header>
+      <div class="coordinates" aria-hidden="true">
+        <span>RA 17h 45m 40s</span>
+        <span>DEC −29° 00′ 28″</span>
+      </div>
+    </main>
+    <noscript>这个可视化需要启用 JavaScript。</noscript>
+    <script src="script.js"></script>
+  </body>
+</html>
